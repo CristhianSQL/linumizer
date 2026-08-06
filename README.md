@@ -72,7 +72,3 @@ linumizer/
    - Cada tweak deve: mostrar estado atual → confirmar com `ui_confirm` → fazer `backup_file` antes de alterar → aplicar → `log_action`
 2. Adicione `source "$LINUMIZER_DIR/modules/nome_do_modulo.sh"` em `linumizer.sh`
 3. Adicione a entrada correspondente no menu principal
-
-## Licença
-
-Defina a licença do projeto aqui (ex: MIT) antes de publicar.
