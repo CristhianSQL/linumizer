@@ -13,7 +13,7 @@ curl -fsSL https://linumizer.exemplo/install.sh | bash
 Ou manualmente:
 
 ```bash
-git clone https://github.com/SEU_USUARIO/linumizer.git
+git clone https://github.com/CristhianSQL/linumizer.git
 cd linumizer
 chmod +x install.sh
 ./install.sh
