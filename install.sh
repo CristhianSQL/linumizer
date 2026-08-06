@@ -3,12 +3,11 @@
 # Instalador do Linumizer. Uso recomendado:
 #   curl -fsSL https://linumizer.exemplo/install.sh | bash
 #
-# ATENÇÃO: ajuste LINUMIZER_REPO abaixo para a URL real do seu repositório
-# antes de publicar/distribuir este instalador.
+
 
 set -euo pipefail
 
-LINUMIZER_REPO="https://github.com/SEU_USUARIO/linumizer.git"
+LINUMIZER_REPO="https://github.com/CristhianSQL/linumizer.git"
 LINUMIZER_INSTALL_DIR="$HOME/.local/share/linumizer"
 LINUMIZER_BIN_DIR="$HOME/.local/bin"
 LINUMIZER_HOME="$HOME/.linumizer"
